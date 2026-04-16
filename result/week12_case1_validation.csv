@@ -1,0 +1,5 @@
+metric,value
+rmse_to_steady,0.560565
+max_abs_error_to_steady,0.802606
+center_temperature,332.347
+stability_ratio,1.68724

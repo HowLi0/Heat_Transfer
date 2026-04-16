@@ -1,0 +1,21 @@
+# CMake generation dependency list for this directory.
+D:/Code/Heat_Transfer/CMakeLists.txt
+D:/Code/Heat_Transfer/build/CMakeFiles/3.30.0/CMakeCXXCompiler.cmake
+D:/Code/Heat_Transfer/build/CMakeFiles/3.30.0/CMakeRCCompiler.cmake
+D:/Code/Heat_Transfer/build/CMakeFiles/3.30.0/CMakeSystem.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/CMakeCXXInformation.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/CMakeCommonLanguageInclude.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/CMakeGenericSystem.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/CMakeInitializeConfigs.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/CMakeLanguageInformation.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/CMakeRCInformation.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/CMakeSystemSpecificInformation.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/CMakeSystemSpecificInitialize.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/Compiler/MSVC-CXX.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/Compiler/MSVC.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/Platform/Windows-Initialize.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/Platform/Windows-MSVC-CXX.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/Platform/Windows-MSVC.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/Platform/Windows.cmake
+D:/SoftWare/Cmake/share/cmake-3.30/Modules/Platform/WindowsPaths.cmake

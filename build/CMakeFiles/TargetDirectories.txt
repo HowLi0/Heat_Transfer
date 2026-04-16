@@ -1,0 +1,3 @@
+D:/Code/Heat_Transfer/build/CMakeFiles/heat_transfer_solver.dir
+D:/Code/Heat_Transfer/build/CMakeFiles/ALL_BUILD.dir
+D:/Code/Heat_Transfer/build/CMakeFiles/ZERO_CHECK.dir

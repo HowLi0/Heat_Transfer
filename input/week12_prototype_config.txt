@@ -1,0 +1,18 @@
+# Week 12 prototype input file
+# Format: key = value
+
+length = 0.02
+thermal_conductivity = 205.0
+density = 2700.0
+specific_heat = 900.0
+
+left_temperature = 373.15
+right_temperature = 293.15
+initial_temperature = 293.15
+
+time_step = 0.005
+final_time = 2.0
+node_count = 41
+
+# Comma-separated list for parameter scan.
+scan_time_steps = 0.001, 0.0025, 0.005, 0.01, 0.02
